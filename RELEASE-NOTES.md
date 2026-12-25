@@ -1,3 +1,3 @@
-# Privatbudget PRD v72
+# Privatbudget PRD v73
 
-Windows x64. Erstinstallation aus dem signierten GitHub-Release.
+Windows x64 und macOS ARM64. Erstinstallation aus dem signierten GitHub-Release.
